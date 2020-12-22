@@ -127,5 +127,8 @@ Whe algorithm works like that:
 -The Agents steps are big until there is A Pokemon nearby,then their steps are small so that,
 -the agent will catch the Pokemon and will not pass over him.
 
+Our results are:
+![](https://github.com/Reut212/OOP_Ex2/blob/master/PokemonGrades.png?raw=true)
+
 😎
 Enjoy!
